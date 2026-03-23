@@ -1,0 +1,9 @@
+{
+  "name": "pet-avatar-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Hand-drawn pet avatar studio with local backend management and realtime updates.",
+  "scripts": {
+    "start": "python3 server.py"
+  }
+}
